@@ -2,7 +2,7 @@
 
 ## Official Repository for Future Interns Cyber Security Program
 
-**Intern:** MR MOJAPELO
+**Intern:** PHOLOGA MOJAPELO
 **Program:** Future Interns Cyber Security
 **Date:** July 2026
 
