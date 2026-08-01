@@ -2,7 +2,7 @@
 
 ## Official Repository for Future Interns Cyber Security Program
 
-**Intern:** PHOLOGA MOJAPELO
+**Intern:** MR MOJAPELO
 **Program:** Future Interns Cyber Security
 **Date:** July 2026
 
@@ -21,8 +21,24 @@
 - Overall Risk Rating: MEDIUM
 
 **Files:**
-- [Vulnerability Assessment Report](MR%20MOJAPELO%20Vulnerability%20Assessment%20Report.compressd.pdf)
-- [/screenshots/](screenshots/)
+- [Vulnerability Assessment Report](Task%201/Vulnerability_Assessment_Report.pdf)
+- [Screenshots](Task%201/screenshots/)
+
+---
+
+### ✅ Task 2: Phishing Email Detection & Awareness System (Completed)
+
+**Target:** Bradesco Bank Phishing Email
+
+**Summary:**
+- Analyzed real phishing email targeting Bradesco customers
+- Identified 7 phishing indicators
+- SPF, DKIM, DMARC all failed
+- Overall Risk Rating: HIGH (PHISHING CONFIRMED)
+
+**Files:**
+- [Phishing Detection & Awareness Report](Task%202/Phishing_Detection_Awareness_Report.pdf)
+- [Screenshots](Task%202/screenshots/)
 
 ---
 
@@ -30,8 +46,11 @@
 
 - Nmap
 - Qualys SSL Labs
+- Google Admin Toolbox
+- MXToolbox
 - Browser DevTools
 - Canva (Report Design)
+- Google Docs
 
 ---
 
