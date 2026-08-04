@@ -4,9 +4,8 @@
 
 **Intern:** Phologa Mojapelo  
 **Program:** Future Interns Cyber Security  
-**Qualification:** Bachelor of Science in Information Technology in Business Systems  
-**Institution:** IIE Rosebank College  
-**Date:** August 2026
+
+**Date:** July-August 2026
 
 ---
 
