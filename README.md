@@ -130,6 +130,71 @@
 | GitHub | Version control & portfolio |
 | Browser DevTools | Request/response inspection |
 
+
+---
+
+## 🎯 Skills Gained
+
+### Technical Skills
+- ✅ Vulnerability Assessment & Security Auditing
+- ✅ Phishing Email Detection & Analysis
+- ✅ API Security Risk Analysis
+- ✅ Email Header Analysis (SPF, DKIM, DMARC)
+- ✅ Port Scanning & Service Detection
+- ✅ SSL/TLS Configuration Analysis
+- ✅ Risk Classification (Low/Medium/High)
+- ✅ Security Reporting & Documentation
+
+### Tools Proficiency
+- ✅ Nmap
+- ✅ Postman
+- ✅ Qualys SSL Labs
+- ✅ MXToolbox
+- ✅ Google Admin Toolbox
+- ✅ OWASP ZAP
+- ✅ Browser DevTools
+- ✅ Canva
+- ✅ GitHub
+
+### Soft Skills
+- ✅ Risk Communication
+- ✅ Technical Documentation
+- ✅ Client-Ready Deliverables
+- ✅ Analytical Thinking
+- ✅ Problem Solving
+- ✅ Professional Ethics
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+## 🙌 Acknowledgments
+
+- **Future Interns** - For providing this hands-on cybersecurity internship program
+- **IIE Rosebank College** - For academic support and guidance
+- **OWASP Foundation** - For API security best practices
+
+---
+
+## 🔗 Quick Links
+
+- [Future Interns LinkedIn](https://www.linkedin.com/company/future-interns)
+- [My LinkedIn Profile](https://www.linkedin.com/in/your-profile)
+- [JSONPlaceholder API](https://jsonplaceholder.typicode.com)
+
+---
+
+**Prepared by:** Phologa Mojapelo  
+**Date:** August 2026  
+**For:** Future Interns Cyber Security Program
+
+---
+
+*"This repository demonstrates practical cybersecurity skills including vulnerability assessment, phishing detection, and API security analysis - all performed using ethical, read-only methodologies."*
 ---
 
 ## 📂 Repository Structure
