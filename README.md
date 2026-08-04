@@ -2,23 +2,47 @@
 
 ## Official Repository for Future Interns Cyber Security Program
 
-**Intern:** MR MOJAPELO
-**Program:** Future Interns Cyber Security
-**Date:** July 2026
+**Intern:** Phologa Mojapelo  
+**Program:** Future Interns Cyber Security  
+**Qualification:** Bachelor of Science in Information Technology in Business Systems  
+**Institution:** IIE Rosebank College  
+**Date:** August 2026
 
 ---
 
-## 📁 Tasks
+## 📁 Tasks Overview
 
-### ✅ Task 1: Vulnerability Assessment Report (Completed)
+| Task | Title | Status |
+|------|-------|--------|
+| ✅ Task 1 | Vulnerability Assessment Report | COMPLETED |
+| ✅ Task 2 | Phishing Email Detection & Awareness System | COMPLETED |
+| ✅ Task 3 | API Security Risk Analysis | COMPLETED |
+
+---
+
+## 📋 Task 1: Vulnerability Assessment Report
 
 **Target:** A+ Academy LMS (a-plus-lms.onrender.com)
 
 **Summary:**
-- Conducted read-only vulnerability assessment
+- Conducted read-only vulnerability assessment on a live South African smart tutoring platform
 - Identified open ports (80, 443, 8080, 8443)
-- SSL/TLS A+ rating on ALL servers ✅
-- Overall Risk Rating: MEDIUM
+- Analyzed SSL/TLS configuration - A+ rating achieved on ALL servers
+- Classified risks (Low/Medium/High) with business impact analysis
+- Provided clear remediation steps
+
+**Key Findings:**
+
+| Finding | Risk Level |
+|---------|------------|
+| SSL/TLS A+ Rating | POSITIVE |
+| Open Ports (8080, 8443) | MEDIUM |
+| Cloudflare Protection | POSITIVE |
+| Port 113 Properly Closed | POSITIVE |
+
+**Overall Risk Rating:** MEDIUM
+
+**Tools Used:** Nmap · Qualys SSL Labs · Browser DevTools · Canva
 
 **Files:**
 - [Vulnerability Assessment Report](Task%201/Vulnerability_Assessment_Report.pdf)
@@ -26,15 +50,31 @@
 
 ---
 
-### ✅ Task 2: Phishing Email Detection & Awareness System (Completed)
+## 📋 Task 2: Phishing Email Detection & Awareness System
 
-**Target:** Bradesco Bank Phishing Email
+**Target:** Real-world phishing email targeting Bradesco Bank customers
 
 **Summary:**
-- Analyzed real phishing email targeting Bradesco customers
+- Analyzed real phishing email using header analysis tools
 - Identified 7 phishing indicators
-- SPF, DKIM, DMARC all failed
-- Overall Risk Rating: HIGH (PHISHING CONFIRMED)
+- Verified SPF, DKIM, DMARC authentication failures
+- Created employee security awareness training materials
+- Developed 8 Do's and 8 Don'ts for employees
+
+**Key Findings:**
+
+| Finding | Status |
+|---------|--------|
+| Suspicious Sender Domain (@atendimento.com.br) | ❌ FAKE |
+| SPF | ❌ FAILED (temperror) |
+| DKIM | ❌ FAILED (none) |
+| DMARC | ❌ FAILED (temperror) |
+| Suspicious IP (137.184.34.4) | ❌ UNTRUSTED |
+| Urgency Language | ❌ SOCIAL ENGINEERING |
+
+**Overall Risk Rating:** 🔴 HIGH (PHISHING CONFIRMED)
+
+**Tools Used:** MXToolbox · Google Admin Toolbox · Browser Tools · Google Docs
 
 **Files:**
 - [Phishing Detection & Awareness Report](Task%202/Phishing_Detection_Awareness_Report.pdf)
@@ -42,28 +82,55 @@
 
 ---
 
-## 🛠️ Tools Used
+## 📋 Task 3: API Security Risk Analysis
 
-- Nmap
-- Qualys SSL Labs
-- Google Admin Toolbox
-- MXToolbox
-- Browser DevTools
-- Canva (Report Design)
-- Google Docs
+**Target:** JSONPlaceholder API (https://jsonplaceholder.typicode.com)
+
+**Summary:**
+- Performed read-only API security analysis using Postman
+- Tested /users endpoint (GET request, 200 OK)
+- Identified authentication, data exposure, and security control risks
+- Provided remediation recommendations
+
+**Key Findings:**
+
+| Risk | Severity |
+|------|----------|
+| No Authentication Required | MEDIUM |
+| Excessive Data Exposure | MEDIUM |
+| Rate Limiting Implemented | LOW (POSITIVE) |
+| Security Headers Present | LOW (POSITIVE) |
+
+**Overall Risk Rating:** MEDIUM
+
+**Tools Used:** Postman · Browser DevTools · Google Docs
+
+**Files:**
+- [API Security Risk Analysis Report](Task%203/API_Security_Risk_Analysis_Report.pdf)
+- [Screenshots](Task%203/screenshots/)
 
 ---
 
-## 📄 License
+## 🛠️ Tools & Technologies Used
 
-MIT License
+### Security Assessment
+| Tool | Purpose |
+|------|---------|
+| Nmap | Port scanning & service detection |
+| Qualys SSL Labs | SSL/TLS configuration analysis |
+| OWASP ZAP | Passive vulnerability scanning |
+| MXToolbox | Email header analysis |
+| Google Admin Toolbox | Email header analysis |
+| Postman | API testing & inspection |
+
+### Documentation & Reporting
+| Tool | Purpose |
+|------|---------|
+| Canva | Professional report design |
+| Google Docs | Documentation |
+| GitHub | Version control & portfolio |
+| Browser DevTools | Request/response inspection |
 
 ---
 
-## 🙌 Acknowledgments
-
-Future Interns Cyber Security Program
-
----
-
-**Prepared by:** MR MOJAPELO
+## 📂 Repository Structure
